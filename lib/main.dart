@@ -45,7 +45,7 @@ class HelloPage extends StatelessWidget {
             const SizedBox(height: 8),
             const Text('Nama  : Andika Veriando Saragih'),
             const Text('NIM   : 4243550009'),
-            const Text('Kelas : PSIK 24 D'),
+            const Text('Kelas : PSIK 24 C'),
             const SizedBox(height: 24),
             // Widget tambahan: Icon dan ElevatedButton
             const Icon(Icons.favorite, color: Colors.red, size: 32),
